@@ -1,4 +1,4 @@
-<h1 data-importer="text" align="center">Hello there, I am Rene.<br>Aspiring Frontend Developer | Process Automation | <br>Web Development</h1>
+<h1 data-importer="text" align="center">Hello there, I am Rene.<br>Aspiring Frontend Developer <br>| Process Automation | Web Development |</h1>
 
 ###
 
